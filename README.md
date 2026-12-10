@@ -1,4 +1,4 @@
-# Synthia Company — Showroom (concept)
+# Choppers.LostFiles — Showroom (concept)
 
 An interactive streetwear showroom: a lineup of angled garments, a focus view with a giant look number, a red/leopard flip for the reversible jacket, front/back views, and "the look" pieces.
 
@@ -38,14 +38,14 @@ That's the minimum. Everything else is optional:
 
 ```json
 {
-  "name": "Synthia 96 Reversible",
+  "name": "96 Reversible Track Jacket",
   "tagline": "Reversible track jacket.",
   "hero": "red-front.webp",
   "heroBack": "red-back.webp",
   "side": "Red",
   "reverse": { "side": "Leopard", "hero": "leopard-front.webp", "heroBack": "leopard-back.webp" },
   "pieces": [
-    { "name": "Synthia 96 jacket", "image": "jacket.webp" },
+    { "name": "96 track jacket", "image": "jacket.webp" },
     { "name": "Pleated khaki", "image": "trousers.webp" }
   ]
 }

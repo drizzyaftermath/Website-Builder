@@ -6,8 +6,8 @@ const display = Archivo_Black({ weight: "400", subsets: ["latin"], variable: "--
 const body = Inter({ subsets: ["latin"], variable: "--font-body" });
 
 export const metadata: Metadata = {
-  title: "Synthia Company — Showroom",
-  description: "Concept showroom for Synthia Company streetwear.",
+  title: "Choppers.LostFiles — Showroom",
+  description: "Concept showroom for Choppers.LostFiles.",
 };
 
 export const viewport: Viewport = { themeColor: "#F4F3F0" };

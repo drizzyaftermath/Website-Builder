@@ -1,9 +1,9 @@
 {
   "name": "Red / Distressed Denim",
-  "tagline": "Synthia 96 jacket, boxy white tee, gold chain, ripped baggy denim.",
+  "tagline": "96 track jacket, boxy white tee, gold chain, ripped baggy denim.",
   "hero": "jacket.webp",
   "pieces": [
-    { "name": "Synthia 96 jacket", "image": "jacket.webp" },
+    { "name": "96 track jacket", "image": "jacket.webp" },
     { "name": "Boxy white tee", "image": "tee.webp" },
     { "name": "Gold chain", "image": "chain.webp" },
     { "name": "Distressed denim", "image": "jeans.webp" },

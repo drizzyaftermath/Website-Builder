@@ -100,9 +100,9 @@ export default function Showroom({ outfits }: { outfits: Outfit[] }) {
           <a href="#">Collections</a>
           <a href="#">About</a>
         </nav>
-        <a href="#" className="logo" aria-label="Synthia Company home" onClick={(e) => { e.preventDefault(); setMode("overview"); }}>
-          <span className="logo-main">SYNTHIA</span>
-          <span className="logo-sub">COMPANY</span>
+        <a href="#" className="logo" aria-label="Choppers.LostFiles home" onClick={(e) => { e.preventDefault(); setMode("overview"); }}>
+          <span className="logo-main">CHOPPERS</span>
+          <span className="logo-sub">.LOSTFILES</span>
         </a>
         <nav className="nav nav-right" aria-label="Account">
           <a href="#" className="hide-sm">Search</a>
@@ -233,11 +233,15 @@ export default function Showroom({ outfits }: { outfits: Outfit[] }) {
       </main>
 
       <footer className="wordmark" aria-hidden="true">
-        <svg viewBox="0 0 1000 168" preserveAspectRatio="none" role="presentation">
-          <text x="0" y="164" textLength="1000" lengthAdjust="spacingAndGlyphs">SYNTHIA</text>
+        <p className="concept-note">Concept preview · not a live store</p>
+        <svg className="wm-one" viewBox="0 0 2834 168" preserveAspectRatio="none" role="presentation">
+          <text x="0" y="164" textLength="2834" lengthAdjust="spacingAndGlyphs">CHOPPERS.LOSTFILES</text>
+        </svg>
+        <svg className="wm-two" viewBox="0 0 1456 360" preserveAspectRatio="none" role="presentation">
+          <text x="0" y="164" textLength="1456" lengthAdjust="spacingAndGlyphs">CHOPPERS.</text>
+          <text x="0" y="356" textLength="1456" lengthAdjust="spacingAndGlyphs">LOSTFILES</text>
         </svg>
       </footer>
-      <p className="concept-note">Concept preview · not a live store</p>
     </div>
   );
 }
