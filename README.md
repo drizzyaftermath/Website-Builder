@@ -1,0 +1,76 @@
+# Synthia Company — Showroom (concept)
+
+An interactive streetwear showroom: a lineup of angled garments, a focus view with a giant look number, a red/leopard flip for the reversible jacket, front/back views, and "the look" pieces.
+
+**Concept only.** There is no store, cart or checkout behind it. Nav links are placeholders.
+
+- Next.js (static export) + TypeScript + plain CSS. No 3D library, no animation library.
+- Keyboard: ← / → to browse, Enter to open, Esc to go back, F to flip side, B for back view.
+- Touch: swipe left/right. Click a side garment to bring it forward; click the front one to open it.
+- Respects "reduced motion" settings.
+
+## Run it
+
+```bash
+npm install
+npm run dev        # http://localhost:3000
+npm run build      # outputs a static site to /out
+```
+
+## Add an outfit (the easy part)
+
+1. Make a folder in `public/outfits/`. The number at the front sets the order:
+   `public/outfits/15-my-new-look/`
+2. Drop in your images. **Use cut-out PNG or WebP images with a transparent background.**
+   Free ways to cut out a photo: right-click an image in macOS Finder → Quick Actions → Remove Background,
+   [remove.bg](https://www.remove.bg), Photoroom, or `tools/cutout.py` in this repo.
+3. Add an `outfit.json` in the folder:
+
+```json
+{
+  "name": "My New Look",
+  "tagline": "One line about it.",
+  "hero": "jacket.webp"
+}
+```
+
+That's the minimum. Everything else is optional:
+
+```json
+{
+  "name": "Synthia 96 Reversible",
+  "tagline": "Reversible track jacket.",
+  "hero": "red-front.webp",
+  "heroBack": "red-back.webp",
+  "side": "Red",
+  "reverse": { "side": "Leopard", "hero": "leopard-front.webp", "heroBack": "leopard-back.webp" },
+  "pieces": [
+    { "name": "Synthia 96 jacket", "image": "jacket.webp" },
+    { "name": "Pleated khaki", "image": "trousers.webp" }
+  ]
+}
+```
+
+| Field | What it does |
+| --- | --- |
+| `hero` | Main image in the lineup (required) |
+| `heroBack` | Adds a Front/Back toggle |
+| `side` + `reverse` | Adds a side flip, like Red/Leopard |
+| `pieces` | Shows "the look" thumbnails in the focus view |
+
+To remove an outfit, delete its folder (or rename it to start with `_` to hide it).
+If a file name in `outfit.json` is wrong, the build stops and tells you which one.
+
+## Host it for free
+
+The site builds to plain files, so any static host works:
+
+- **Vercel** (easiest): import the GitHub repo at vercel.com/new. Hobby plan is free for non-commercial use.
+- **Netlify** or **Cloudflare Pages**: build command `npm run build`, output folder `out`.
+
+## Where things live
+
+- `public/outfits/` — one folder per outfit
+- `src/lib/outfits.ts` — reads the outfit folders at build time
+- `src/components/Showroom.tsx` — lineup, focus view, flip, keyboard and swipe
+- `src/app/globals.css` — all styling (colors and sizes are at the top)
