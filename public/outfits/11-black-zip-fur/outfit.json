@@ -1,11 +1,24 @@
 {
   "name": "Black Zip / Fur On",
+  "category": "Looks",
   "tagline": "SYN zip hoodie with fur hood, leather-panel denim, combat boots.",
   "hero": "hoodie.webp",
   "pieces": [
-    { "name": "SYN fur hood zip", "image": "hoodie.webp" },
-    { "name": "Blue headband", "image": "headband.webp" },
-    { "name": "Leather-panel denim", "image": "jeans.webp" },
-    { "name": "Black lug boot", "image": "boots.webp" }
+    {
+      "name": "SYN fur hood zip",
+      "image": "hoodie.webp"
+    },
+    {
+      "name": "Blue headband",
+      "image": "headband.webp"
+    },
+    {
+      "name": "Leather-panel denim",
+      "image": "jeans.webp"
+    },
+    {
+      "name": "Black lug boot",
+      "image": "boots.webp"
+    }
   ]
 }

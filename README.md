@@ -8,6 +8,9 @@ An interactive streetwear showroom: a lineup of angled garments, a focus view wi
 - Keyboard: ← / → to browse, Enter to open, Esc to go back, F to flip side, B for back view.
 - Touch: swipe left/right. Click a side garment to bring it forward; click the front one to open it.
 - Respects "reduced motion" settings.
+- Every look has its own link (`/look/<folder-name-without-number>/`) with a Share button and a link-preview image.
+  Preview images are made automatically from each hero image when the site builds.
+- Tap the piece in the focus view to zoom (Z key). Sound is off by default; the toggle sits in the header.
 
 ## Run it
 
@@ -29,6 +32,7 @@ npm run build      # outputs a static site to /out
 ```json
 {
   "name": "My New Look",
+  "category": "Jackets",
   "tagline": "One line about it.",
   "hero": "jacket.webp"
 }
@@ -54,6 +58,7 @@ That's the minimum. Everything else is optional:
 | Field | What it does |
 | --- | --- |
 | `hero` | Main image in the lineup (required) |
+| `category` | Puts it under a filter tab (Jackets, Tees, Looks…). New names make new tabs |
 | `heroBack` | Adds a Front/Back toggle |
 | `side` + `reverse` | Adds a side flip, like Red/Leopard |
 | `pieces` | Shows "the look" thumbnails in the focus view |

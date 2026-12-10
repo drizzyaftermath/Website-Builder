@@ -1,9 +1,14 @@
 {
   "name": "96 Reversible Track Jacket",
+  "category": "Jackets",
   "tagline": "Reversible track jacket. Vintage washed red one side, leopard faux fur the other.",
   "side": "Red",
   "hero": "red-front.webp",
   "heroBack": "red-back.webp",
-  "reverse": { "side": "Leopard", "hero": "leopard-front.webp", "heroBack": "leopard-back.webp" },
+  "reverse": {
+    "side": "Leopard",
+    "hero": "leopard-front.webp",
+    "heroBack": "leopard-back.webp"
+  },
   "pieces": []
 }

@@ -13,6 +13,8 @@ import path from "node:path";
 export type OutfitJson = {
   name: string;
   tagline?: string;
+  /** Optional filter tab, e.g. "Jackets", "Tees", "Looks". */
+  category?: string;
   /** Main image shown in the lineup (a file in the same folder). */
   hero: string;
   /** Optional back view of the hero garment. */
@@ -32,6 +34,7 @@ export type Outfit = {
   index: number;
   name: string;
   tagline: string;
+  category?: string;
   sides: Side[];
   pieces: { name: string; image: string }[];
 };
@@ -90,9 +93,14 @@ export function loadOutfits(): Outfit[] {
       index: outfits.length + 1,
       name: data.name,
       tagline: data.tagline ?? "",
+      category: data.category?.trim() || undefined,
       sides,
       pieces: (data.pieces ?? []).map((p) => ({ name: p.name, image: url(p.image) })),
     });
   }
   return outfits;
 }
+
+export const SITE_URL = process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+  : "http://localhost:3000";

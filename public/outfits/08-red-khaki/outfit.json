@@ -1,11 +1,24 @@
 {
   "name": "Red / Khaki",
+  "category": "Looks",
   "tagline": "96 track jacket with leopard collar, black polo knit, pleated khakis.",
   "hero": "jacket.webp",
   "pieces": [
-    { "name": "96 track jacket", "image": "jacket.webp" },
-    { "name": "Black polo knit", "image": "polo.webp" },
-    { "name": "Pleated khaki trouser", "image": "trousers.webp" },
-    { "name": "Brown suede lug shoe", "image": "shoes.webp" }
+    {
+      "name": "96 track jacket",
+      "image": "jacket.webp"
+    },
+    {
+      "name": "Black polo knit",
+      "image": "polo.webp"
+    },
+    {
+      "name": "Pleated khaki trouser",
+      "image": "trousers.webp"
+    },
+    {
+      "name": "Brown suede lug shoe",
+      "image": "shoes.webp"
+    }
   ]
 }

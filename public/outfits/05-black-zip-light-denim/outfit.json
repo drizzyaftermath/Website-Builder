@@ -1,11 +1,24 @@
 {
   "name": "Black Zip / Light Denim",
+  "category": "Looks",
   "tagline": "SYN zip hoodie, red plaid overshirt, washed baggy denim.",
   "hero": "hoodie.webp",
   "pieces": [
-    { "name": "SYN zip hoodie", "image": "hoodie.webp" },
-    { "name": "Red plaid shirt", "image": "shirt.webp" },
-    { "name": "Light wash denim", "image": "jeans.webp" },
-    { "name": "Pink/green court sneaker", "image": "sneakers.webp" }
+    {
+      "name": "SYN zip hoodie",
+      "image": "hoodie.webp"
+    },
+    {
+      "name": "Red plaid shirt",
+      "image": "shirt.webp"
+    },
+    {
+      "name": "Light wash denim",
+      "image": "jeans.webp"
+    },
+    {
+      "name": "Pink/green court sneaker",
+      "image": "sneakers.webp"
+    }
   ]
 }

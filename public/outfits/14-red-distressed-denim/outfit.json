@@ -1,12 +1,28 @@
 {
   "name": "Red / Distressed Denim",
+  "category": "Looks",
   "tagline": "96 track jacket, boxy white tee, gold chain, ripped baggy denim.",
   "hero": "jacket.webp",
   "pieces": [
-    { "name": "96 track jacket", "image": "jacket.webp" },
-    { "name": "Boxy white tee", "image": "tee.webp" },
-    { "name": "Gold chain", "image": "chain.webp" },
-    { "name": "Distressed denim", "image": "jeans.webp" },
-    { "name": "Black star skate shoe", "image": "sneakers.webp" }
+    {
+      "name": "96 track jacket",
+      "image": "jacket.webp"
+    },
+    {
+      "name": "Boxy white tee",
+      "image": "tee.webp"
+    },
+    {
+      "name": "Gold chain",
+      "image": "chain.webp"
+    },
+    {
+      "name": "Distressed denim",
+      "image": "jeans.webp"
+    },
+    {
+      "name": "Black star skate shoe",
+      "image": "sneakers.webp"
+    }
   ]
 }
