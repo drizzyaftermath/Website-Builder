@@ -227,6 +227,7 @@ export default function Showroom({ outfits, initialSlug }: { outfits: Outfit[]; 
       <header className="header">
         <nav className="nav nav-left" aria-label="Primary">
           <a href="/" onClick={(e) => { e.preventDefault(); chooseCategory(ALL); }}>Shop</a>
+          <a href="/showroom-3d/">Showroom 3D</a>
           <a href="#" className="hide-sm">Collections</a>
           <a href="#" className="hide-sm">About</a>
         </nav>
