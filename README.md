@@ -14,7 +14,9 @@ An interactive streetwear showroom: a lineup of angled garments, a focus view wi
 
 ## Showroom 3D
 
-A second showroom lives at `/showroom-3d/`: a dark walk-in gallery built with three.js, using the same outfit folders.
+A second showroom lives at `/showroom-3d/`: a dark walk-in gallery built with three.js. It has its own lineup in `public/outfits-3d/`
+(same folder and `outfit.json` format as `public/outfits/`, so the two showrooms can carry different pieces).
+The numbers on those folders are deliberately mixed so brands and garment types alternate around the room.
 Garments hang on rails under their own spotlights. Click (or tap) one to pull it off the rail, then drag it to spin it and see the back.
 Pieces with a `reverse` side get a side switch, and every piece has its own link at `/showroom-3d/look/<slug>/`.
 Keyboard: ← / → to browse, Esc to go back, F to flip side, B for back view, Z to zoom. The code is in `src/components/showroom3d/`.
