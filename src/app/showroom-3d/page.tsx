@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Choppers.LostFiles — Showroom 3D",
     description: "Walk into the lost files.",
-    images: [{ url: "/og/home.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/og/home-3d.jpg", width: 1200, height: 630 }],
     type: "website",
   },
 };
@@ -16,5 +16,5 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: "#050505" };
 
 export default function Page() {
-  return <Showroom3D outfits={loadOutfits()} />;
+  return <Showroom3D outfits={loadOutfits("outfits-3d")} />;
 }

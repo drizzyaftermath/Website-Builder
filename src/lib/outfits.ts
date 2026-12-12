@@ -39,9 +39,12 @@ export type Outfit = {
   pieces: { name: string; image: string }[];
 };
 
-const ROOT = path.join(process.cwd(), "public", "outfits");
-
-export function loadOutfits(): Outfit[] {
+/**
+ * @param dir Folder inside /public to read. The classic showroom uses "outfits";
+ *            Showroom 3D has its own lineup in "outfits-3d".
+ */
+export function loadOutfits(dir = "outfits"): Outfit[] {
+  const ROOT = path.join(process.cwd(), "public", dir);
   if (!fs.existsSync(ROOT)) return [];
   const folders = fs
     .readdirSync(ROOT, { withFileTypes: true })
@@ -53,23 +56,23 @@ export function loadOutfits(): Outfit[] {
   for (const folder of folders) {
     const file = path.join(ROOT, folder, "outfit.json");
     if (!fs.existsSync(file)) {
-      console.warn(`[outfits] Skipping "${folder}": no outfit.json`);
+      console.warn(`[${dir}] Skipping "${folder}": no outfit.json`);
       continue;
     }
     let data: OutfitJson;
     try {
       data = JSON.parse(fs.readFileSync(file, "utf8"));
     } catch (e) {
-      throw new Error(`[outfits] ${folder}/outfit.json is not valid JSON: ${(e as Error).message}`);
+      throw new Error(`[${dir}] ${folder}/outfit.json is not valid JSON: ${(e as Error).message}`);
     }
-    const url = (f: string) => `/outfits/${folder}/${f}`;
+    const url = (f: string) => `/${dir}/${folder}/${f}`;
     const check = (f: string | undefined) => {
       if (f && !fs.existsSync(path.join(ROOT, folder, f))) {
-        throw new Error(`[outfits] ${folder}/outfit.json points to "${f}", but that file is missing`);
+        throw new Error(`[${dir}] ${folder}/outfit.json points to "${f}", but that file is missing`);
       }
     };
     if (!data.name || !data.hero) {
-      throw new Error(`[outfits] ${folder}/outfit.json needs at least "name" and "hero"`);
+      throw new Error(`[${dir}] ${folder}/outfit.json needs at least "name" and "hero"`);
     }
     check(data.hero);
     check(data.heroBack);

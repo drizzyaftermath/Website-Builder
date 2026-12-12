@@ -228,7 +228,7 @@ export default function Showroom3D({ outfits, initialSlug }: { outfits: Outfit[]
   if (outfits.length === 0) {
     return (
       <main className="s3d s3d-empty">
-        <p>No outfits yet. Add a folder to <code>public/outfits/</code> (see README).</p>
+        <p>No outfits yet. Add a folder to <code>public/outfits-3d/</code> (see README).</p>
       </main>
     );
   }
